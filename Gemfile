@@ -37,7 +37,7 @@ gem "tzinfo-data", platforms: %i[windows jruby]
 group :development, :test do
   # gem "annotate", "~> 3.2"
   gem "dotenv", require: false # load docker/secret-envs in bare (non-Docker) dev/test
-  gem "brakeman", "~> 8.0", ">= 8.0.4", require: false
+  gem "brakeman", "~> 8.0", require: false
   gem "faker", "~> 3.8"
   gem "fasterer", "~> 0.11.0"
   gem "letter_opener_web", "~> 3.0"
