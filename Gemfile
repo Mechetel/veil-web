@@ -28,7 +28,7 @@ gem "solid_cable"
 gem "solid_queue"
 gem "mission_control-jobs"
 
-gem "kamal", "~> 2.11", require: false
+gem "kamal", "~> 2.12", require: false
 gem "thruster", require: false
 
 gem "bootsnap", require: false
