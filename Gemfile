@@ -52,7 +52,7 @@ end
 group :development do
   gem "web-console"
   gem "hotwire-spark", "~> 0.1.13"
-  gem "ruby-lsp", "~> 0.26.9"
+  gem "ruby-lsp", "~> 0.26.10"
   gem "ruby-lsp-rails", "~> 0.4.8"
 end
 
