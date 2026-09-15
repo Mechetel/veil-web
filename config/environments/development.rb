@@ -45,6 +45,12 @@ Rails.application.configure do
   config.action_controller.default_url_options = { host: "localhost", port: 3000 }
   Rails.application.routes.default_url_options = { host: "localhost", port: 3000 }
 
+  # veil-core POSTs its results to /callbacks/* using this hostname (it runs in a
+  # separate Docker network and reaches us through the host). Host authorization
+  # allows localhost + raw IPs by default, so without this the callbacks are
+  # rejected with 403 "Blocked hosts" and jobs never leave "processing".
+  config.hosts << "host.docker.internal"
+
   # View sent emails (e.g. password reset) in the browser at /letter_opener.
   config.action_mailer.delivery_method = :letter_opener_web
 
